@@ -20,7 +20,7 @@ On macOS `Ctrl` is `⌘`. `F1` shows the controls of the current editor.
 | `Ctrl+=` · `Ctrl+-` · `Ctrl+0` | zoom in · out · fit (2D) |
 
 ## Tools
-| Key | Voxel | Point cloud | 2D grid | Labelling |
+| Key | Voxel | Point cloud | 2D grid | Labeling |
 |---|---|---|---|---|
 | `H` | navigate | navigate | navigate | navigate |
 | `V` | select | select | — | select |
@@ -36,17 +36,17 @@ On macOS `Ctrl` is `⌘`. `F1` shows the controls of the current editor.
 |---|---|
 | `Shift`+drag · `Shift`+right drag · right click | rectangle select · rectangle deselect · deselect |
 | `Ctrl`+drag · `Ctrl`+right drag | paint with the brush · take back, with the view fixed |
-| `Delete` · `Backspace` | erase selection (labelling: clear labels) · undo last selection step |
+| `Delete` · `Backspace` | erase selection (labeling: clear labels) · undo last selection step |
 | `Ctrl+A` · `Ctrl+Shift+I` · `Esc` or `Ctrl+D` | select all visible · invert · deselect |
 | `Shift` · `Alt` while drawing (2D) | lock to 0°·45°·90° or square · from the centre |
 | `O` `F` `U` (2D) | paint occupied · free · unknown |
 
-## Labelling
+## Labeling
 | Keys | Action |
 |---|---|
-| `Ctrl+L` | labelling mode on / off |
+| `Ctrl+L` | labeling mode on / off |
 | `Enter` · `Ctrl+1`…`Ctrl+9` · `Ctrl+0` | label with the active class · the n-th class · clear labels |
-| `P` · `N` · `Alt`+click | protection · next unlabelled area · take the class under the cursor |
+| `P` · `N` · `Alt`+click | protection · next unlabeled area · take the class under the cursor |
 
 ## Frames
 | Keys | Action |

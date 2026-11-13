@@ -1,6 +1,6 @@
 # 복셀 편집기
 
-![떠 있는 잡음과 잔상 덩어리를 지우고, 구멍을 메우고, 복셀을 추가하는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/voxel.gif)
+![떠 있는 잡음과 잔상 덩어리를 지우고, 구멍을 메우고, 복셀을 추가하는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/voxel.gif)
 
 OctoMap `.bt`(바이너리), `.ot`(`OcTree`, `OcTreeStamped`, `ColorOcTree`), 복셀 `.npz` 를 엽니다.
 
@@ -28,4 +28,4 @@ OctoMap `.bt`(바이너리), `.ot`(`OcTree`, `OcTreeStamped`, `ColorOcTree`), �
 맵을 구역으로 나눠 먼 구역은 굵게 그리고 편집한 구역만 다시 그립니다. 3,500만 복셀 건물도 조작할 수 있습니다.
 
 ## 복셀 라벨링
-`Ctrl+L` 로 복셀 라벨링: 라벨 붓, 스마트 선택, 클래스 색, *섞인 복셀 선택* — [[라벨링|Labelling-ko]] 참고.
+`Ctrl+L` 로 복셀 라벨링: 라벨 붓, 스마트 선택, 클래스 색, *섞인 복셀 선택* — [라벨링](Labeling-ko) 참고.

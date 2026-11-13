@@ -1,10 +1,10 @@
 # Smart Pick
 
-![Smart pick on a KITTI frame: a car, a pedestrian, a pole and the road, each with one click](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/smart_pick.gif)
+![Smart pick on a KITTI frame: a car, a pedestrian, a pole and the road, each with one click](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/smart_pick.gif)
 
-<sub>LiDAR data: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), drive 2011_09_26_0005 (Geiger et al.), CC BY-NC-SA 3.0; frame 0 labelled by hand.</sub>
+<sub>LiDAR data: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), drive 2011_09_26_0005 (Geiger et al.), CC BY-NC-SA 3.0; frame 0 labeled by hand.</sub>
 
-Press `W` (labelling mode) and click a point: smart pick selects what that point belongs to. With *Label right away* the result is labelled at once; otherwise it is added to the selection (`Ctrl`+click removes) and `Enter` labels it.
+Press `W` (labeling mode) and click a point: smart pick selects what that point belongs to. With *Label right away* the result is labeled at once; otherwise it is added to the selection (`Ctrl`+click removes) and `Enter` labels it.
 
 ## Modes (*Finds*)
 | Mode | Finds | Stops at |
@@ -23,7 +23,7 @@ Press `W` (labelling mode) and click a point: smart pick selects what that point
 | Flatness [m] / Max. bend [°] | tolerance of the flat / smooth surface modes |
 | Label right away | label instead of select |
 
-`[` / `]` loosen or tighten the last pick and redo it. Protected or locked points are never picked, but still count as scenery, so the ground under an object is found even when already labelled.
+`[` / `]` loosen or tighten the last pick and redo it. Protected or locked points are never picked, but still count as scenery, so the ground under an object is found even when already labeled.
 
 ## Ground filter
 *Select ground* / *Select everything above ground* estimate the lowest surface per cell (*Cell size*, *Max. slope*, *Height above ground*); in a sequence every frame is judged on its own.

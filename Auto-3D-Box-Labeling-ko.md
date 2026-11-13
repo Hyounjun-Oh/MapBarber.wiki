@@ -1,6 +1,6 @@
 # 자동 3D 박스 라벨링
 
-![직접 라벨링한 0번 프레임에서 KITTI 주행 154개 스캔 전체로 자동 3D 박스 라벨링](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/auto_labelling.webp)
+![직접 라벨링한 0번 프레임에서 KITTI 주행 154개 스캔 전체로 자동 3D 박스 라벨링](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/auto_labeling.webp)
 
 <sub>LiDAR 데이터: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), 2011_09_26_0005 주행 (Geiger et al.), CC BY-NC-SA 3.0. 0번 프레임은 직접 라벨링한 GT. 0번부터 153번 프레임까지 한 번에 자동 라벨링한 뒤, 시점을 LiDAR 에 고정하고 스캔 단위로 재생했습니다.</sub>
 

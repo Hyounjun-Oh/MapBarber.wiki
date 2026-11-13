@@ -1,6 +1,6 @@
 # Voxel Editor
 
-![Removing floating specks and a ghost blob, filling a hole and adding voxels](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/voxel.gif)
+![Removing floating specks and a ghost blob, filling a hole and adding voxels](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/voxel.gif)
 
 Opens OctoMap `.bt` (binary), `.ot` (`OcTree`, `OcTreeStamped`, `ColorOcTree`) and `.npz` voxel archives.
 
@@ -27,5 +27,5 @@ Opens OctoMap `.bt` (binary), `.ot` (`OcTree`, `OcTreeStamped`, `ColorOcTree`) a
 ## Large maps
 The map is stored in chunks: distant chunks are drawn coarser and edits redraw only what they touch, so a 35-million-voxel building stays interactive.
 
-## Labelling voxels
-`Ctrl+L` switches to voxel labelling: label brush, smart pick, class colours, *Select mixed voxels* — see [[Labelling]].
+## Labeling voxels
+`Ctrl+L` switches to voxel labeling: label brush, smart pick, class colours, *Select mixed voxels* — see [Labeling](Labeling).

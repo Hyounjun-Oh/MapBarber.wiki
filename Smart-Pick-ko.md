@@ -1,6 +1,6 @@
 # 스마트 선택
 
-![KITTI 프레임에서 차, 보행자, 기둥, 도로를 각각 클릭 한 번으로 선택](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/smart_pick.gif)
+![KITTI 프레임에서 차, 보행자, 기둥, 도로를 각각 클릭 한 번으로 선택](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/smart_pick.gif)
 
 <sub>LiDAR 데이터: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), 2011_09_26_0005 주행 (Geiger et al.), CC BY-NC-SA 3.0. 0번 프레임은 직접 라벨링한 GT.</sub>
 

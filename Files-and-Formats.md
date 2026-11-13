@@ -4,7 +4,7 @@
 |---|---|---|
 | Voxel map | OctoMap `.bt`, `.ot` (`OcTree`, `OcTreeStamped`, `ColorOcTree`), `.npz` | voxel |
 | Point cloud | `.pcd` (ascii, binary, organized), `.ply`, `.xyz` / `.txt` / `.csv`, `.npy`, `.npz`, `.las` / `.laz`, `.bin` | point cloud |
-| Frame sequence | a folder of scans with poses — see [[Frame Sequences|Frame-Sequences]] | point cloud (labelling) |
+| Frame sequence | a folder of scans with poses — see [Frame Sequences](Frame-Sequences) | point cloud (labeling) |
 | 2D grid | map_server `.yaml` + `.pgm` / `.png` / `.bmp`, or the bare image | grid |
 
 ## What is kept
@@ -22,7 +22,7 @@
 | voxel labels | `name.labels.npz` beside the voxel map |
 | classes | `labels.yaml` (SemanticKITTI config sections are understood) |
 | boxes | `name.boxes.json` or `boxes/<frame>.json` |
-| export | SemanticKITTI sequence + `semantic-kitti.yaml`, KITTI `label_2/*.txt`, OpenPCDet boxes |
+| export | SemanticKITTI, KITTI object (`label_2` + `calib`), KITTI tracking, OpenPCDet — [Benchmark Export](Benchmark-Export) |
 
 ## Safety
 - Backups `name.bak_YYYYmmdd_HHMMSS` when overwriting (File menu).

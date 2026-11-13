@@ -1,6 +1,6 @@
 # 2D 격자 편집기
 
-![잡티를 지우고, 출입구를 막고, 장애물을 그리고, 구멍을 채우고, 테두리를 자르는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/grid.gif)
+![잡티를 지우고, 출입구를 막고, 장애물을 그리고, 구멍을 채우고, 테두리를 자르는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/grid.gif)
 
 ROS map_server 맵(`.yaml` + `.pgm` / `.png` / `.bmp`, 또는 이미지만)을 엽니다.
 

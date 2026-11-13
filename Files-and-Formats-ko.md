@@ -4,7 +4,7 @@
 |---|---|---|
 | 복셀 맵 | OctoMap `.bt`, `.ot` (`OcTree`, `OcTreeStamped`, `ColorOcTree`), `.npz` | 복셀 |
 | 포인트 클라우드 | `.pcd` (ascii, binary, 정렬형), `.ply`, `.xyz` / `.txt` / `.csv`, `.npy`, `.npz`, `.las` / `.laz`, `.bin` | 포인트 클라우드 |
-| 프레임 시퀀스 | pose 가 있는 스캔 폴더 — [[프레임 시퀀스|Frame-Sequences-ko]] 참고 | 포인트 클라우드 (라벨링) |
+| 프레임 시퀀스 | pose 가 있는 스캔 폴더 — [프레임 시퀀스](Frame-Sequences-ko) 참고 | 포인트 클라우드 (라벨링) |
 | 2D 격자 | map_server `.yaml` + `.pgm` / `.png` / `.bmp`, 또는 이미지만 | 격자 |
 
 ## 유지되는 정보
@@ -22,7 +22,7 @@
 | 복셀 라벨 | 복셀 맵 옆 `name.labels.npz` |
 | 클래스 | `labels.yaml` (SemanticKITTI 설정 형식도 읽음) |
 | 박스 | `name.boxes.json` 또는 `boxes/<frame>.json` |
-| 내보내기 | SemanticKITTI 시퀀스 + `semantic-kitti.yaml`, KITTI `label_2/*.txt`, OpenPCDet 박스 |
+| 내보내기 | SemanticKITTI, KITTI object(`label_2` + `calib`), KITTI tracking, OpenPCDet — [벤치마크 내보내기](Benchmark-Export-ko) |
 
 ## 안전
 - 덮어쓸 때 백업 `name.bak_YYYYmmdd_HHMMSS` (파일 메뉴).

@@ -12,7 +12,7 @@ pose 가 있는 LiDAR 스캔 폴더는 하나의 시퀀스로 열립니다(`Ctrl
 *pose 파일 불러오기…*로 다른 pose 파일을 고르고, *pose 없이 보기*로 pose 를 뺍니다.
 
 ## 타임라인
-![타임라인으로 프레임을 합치고, 구간을 넘기고, 스캔 하나씩 보는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/frames.gif)
+![타임라인으로 프레임을 합치고, 구간을 넘기고, 스캔 하나씩 보는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/frames.gif)
 
 | 동작 | 방법 |
 |---|---|
@@ -28,7 +28,7 @@ pose 가 있는 LiDAR 스캔 폴더는 하나의 시퀀스로 열립니다(`Ctrl
 - *라벨 적용 프레임*: 화면의 프레임 중 한 프레임에만 라벨을 붙입니다.
 - *다른 프레임에 라벨 제안*: 정지한 클래스의 라벨을 다른 모든 프레임에 제안으로 전달합니다(*대응 거리* 이내).
 - *프레임마다 다른 라벨 선택*: 다른 프레임의 가까운 점과 라벨이 다른 점을 찾습니다.
-- 움직이는 물체는 [[자동 3D 박스 라벨링|Auto-3D-Box-Labelling-ko]]으로 라벨링합니다.
+- 움직이는 물체는 [자동 3D 박스 라벨링](Auto-3D-Box-Labeling-ko)으로 라벨링합니다.
 
 ## 파일
 라벨은 프레임마다 `labels/<frame>.label`(SemanticKITTI 구성), 박스는 `boxes/<frame>.json`, 클래스는 `labels.yaml` 에 저장됩니다.

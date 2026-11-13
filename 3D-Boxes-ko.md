@@ -1,6 +1,6 @@
 # 3D 박스
 
-![KITTI 프레임에서 차와 보행자에 자동 3D 박스를 만들고 하나를 편집](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/boxes.gif)
+![KITTI 프레임에서 차와 보행자에 자동 3D 박스를 만들고 하나를 편집](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/boxes.gif)
 
 <sub>LiDAR 데이터: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), 2011_09_26_0005 주행 (Geiger et al.), CC BY-NC-SA 3.0. 0번 프레임은 직접 라벨링한 GT.</sub>
 
@@ -29,4 +29,4 @@
 ## 파일
 - 단일 클라우드: `name.boxes.json`, 시퀀스: `boxes/<frame>.json` (센서 좌표계).
 - 박스마다: class, instance, center, size [L, W, H], yaw, points (+ score, 남은 점, 수정됨).
-- *표준 형식으로 내보내기…*: KITTI object `label_2/*.txt`(카메라 좌표계), OpenPCDet `x y z dx dy dz heading class`.
+- *표준 형식으로 내보내기…*: KITTI object `label_2/*.txt`(카메라 좌표계), KITTI tracking, OpenPCDet `x y z dx dy dz heading class` — [벤치마크 내보내기](Benchmark-Export-ko) 참고.
