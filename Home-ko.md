@@ -4,7 +4,9 @@
 
 **[English wiki →](Home)**
 
-![KITTI 주행 전체에 걸친 자동 3D 박스 추적](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/tracking.webp)
+![복셀 편집기, 포인트 클라우드 편집기, 2D 격자 편집기, 변환, 포인트 클라우드 라벨링, 스마트 선택, 3D 박스, 자동 3D 박스 라벨링, 프레임 시퀀스](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/home_ko.webp)
+
+<sub>LiDAR 데이터: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), 2011_09_26_0005 주행 (Geiger et al.), CC BY-NC-SA 3.0. 0번 프레임은 직접 라벨링한 GT.</sub>
 
 ## 처음이라면
 1. [[설치|Installation-ko]] — 소스로 실행하거나 pip 로 설치
@@ -24,7 +26,7 @@
 | [[라벨링|Labelling-ko]] | 라벨링 모드, 클래스, 라벨 도구, 보호, 검수, 물체, 라벨 파일 |
 | [[스마트 선택|Smart-Pick-ko]] | 클릭 한 번에 물체·면·평면 선택, 지면 필터 |
 | [[3D 박스|3D-Boxes-ko]] | 라벨에서 자동으로 만드는 세워진 박스, 편집, 벗어난 점 |
-| [[자동 3D 박스 추적|Auto-3D-Box-Tracking-ko]] | 시퀀스에서 박스를 시간순·역순으로 따라가기 |
+| [[자동 3D 박스 라벨링|Auto-3D-Box-Labelling-ko]] | 시퀀스에서 박스와 포인트 라벨을 시간순·역순으로 이어 붙이기 |
 | [[프레임 시퀀스|Frame-Sequences-ko]] | 스캔 폴더, pose, 타임라인, 프레임 간 라벨 전달 |
 
 ## 참고

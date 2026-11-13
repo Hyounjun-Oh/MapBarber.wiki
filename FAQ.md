@@ -10,8 +10,8 @@ Restart MapBarber: a running window keeps the code and translations it started w
 ## A KITTI raw drive does not show poses
 The drive folder needs `oxts/data`, and `calib_imu_to_velo.txt` must sit one folder up (as in the KITTI download).
 
-## Tracking loses an object or takes too much
-See [[Auto 3D Box Tracking|Auto-3D-Box-Tracking]]: raise *Search around the box* for fast objects, check the `?` frames, correct a box and use *Re-track from the corrected box*. Frames below the accept score never teach the next frame.
+## Auto labelling loses an object or takes too much
+See [[Auto 3D Box Labelling|Auto-3D-Box-Labelling]]: raise *Search around the box* for fast objects, check the `?` frames, correct a box and use *Auto-label again from the corrected box*. Frames below the accept score never teach the next frame.
 
 ## How it works
 MapBarber is an independent implementation written from published file layouts; it does not use or derive from OctoMap, PCL or map_server code. Octrees are read and written as a linear octree (sorted Morton codes); edits are set operations on sorted cell keys; connected components and neighbour queries use SciPy; rendering uses VTK in a Qt window.

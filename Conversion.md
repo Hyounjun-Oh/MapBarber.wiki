@@ -1,5 +1,7 @@
 # Conversion
 
+![Point cloud to voxel map to 2D grid, and back to the original points](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/conversion.gif)
+
 The **Convert** menu turns the current map into another kind in a new tab; the original stays untouched.
 
 | From \ To | Voxel map | Point cloud | 2D grid |

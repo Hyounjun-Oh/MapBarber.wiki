@@ -17,7 +17,7 @@ Labelling works on single point clouds, on scan sequences ([[Frame Sequences|Fra
 | Number, name, colour | as in the class list; the number is what files store |
 | Role | *obstacle*, *free surface* or *ignore* — used when labels become maps |
 | Wins any voxel it touches | the class takes a voxel even as a minority (thin poles, people) |
-| Changes shape while it moves | people and animals: tracking keeps them to their labelled size |
+| Changes shape while it moves | people and animals: auto labelling keeps them to their labelled size |
 
 - Presets: indoor robot, SemanticKITTI, LAS codes, blank; *Class list…* loads or saves `labels.yaml`.
 - The eye hides a class, the lock freezes it; click the eye or lock in the header to switch every class.
@@ -51,7 +51,7 @@ Labelling works on single point clouds, on scan sequences ([[Frame Sequences|Fra
 - *Each labelling is a new object* gives every labelling its own object number.
 - *Split class into separate objects* (gap between objects, smallest object), *Merge selection into one object*, *Undo object split (keep class)*.
 - The object list selects and focuses an object; `Delete` after clicking one dissolves it (its points keep their class).
-- Boxes for objects: [[3D Boxes|3D-Boxes]]; following them through frames: [[Auto 3D Box Tracking|Auto-3D-Box-Tracking]].
+- Boxes for objects: [[3D Boxes|3D-Boxes]]; labelling them through frames: [[Auto 3D Box Labelling|Auto-3D-Box-Labelling]].
 
 ## Voxel maps
 - A cloud turned into voxels gives each voxel the class most of its points carry (classes that *win* take it even as a minority).
@@ -70,4 +70,4 @@ Labelling works on single point clouds, on scan sequences ([[Frame Sequences|Fra
 *Load labels…* reads label files (as suggestions for unlabelled points in a sequence), *Save labels only* writes just the labels, *Export in standard formats…* writes a SemanticKITTI sequence, KITTI object labels and OpenPCDet boxes.
 
 ## Undo
-`Ctrl+Z` / `Ctrl+Shift+Z` cover labels, classes, objects, boxes and tracking; one button press is one step.
+`Ctrl+Z` / `Ctrl+Shift+Z` cover labels, classes, objects, boxes and auto labelling; one button press is one step.

@@ -4,7 +4,9 @@
 
 **[한국어 위키 →](Home-ko)**
 
-![Auto 3D box tracking through a whole KITTI drive](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/tracking.webp)
+![Voxel editor, point cloud editor, 2D grid editor, conversion, point cloud labelling, smart pick, 3D boxes, auto 3D box labelling and frame sequences](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/home.webp)
+
+<sub>LiDAR data: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), drive 2011_09_26_0005 (Geiger et al.), CC BY-NC-SA 3.0; frame 0 labelled by hand.</sub>
 
 ## Start here
 1. [[Installation]] — run from source or install with pip
@@ -24,7 +26,7 @@
 | [[Labelling]] | labelling mode, classes, label tools, protection, review, objects, label files |
 | [[Smart Pick|Smart-Pick]] | one click per object, surface or plane; ground filter |
 | [[3D Boxes|3D-Boxes]] | automatic upright boxes from labels, editing, stray points |
-| [[Auto 3D Box Tracking|Auto-3D-Box-Tracking]] | follow boxes forwards or backwards through a sequence |
+| [[Auto 3D Box Labelling|Auto-3D-Box-Labelling]] | carry boxes and point labels forwards or backwards through a sequence |
 | [[Frame Sequences|Frame-Sequences]] | scan folders, poses, the timeline, carrying labels between frames |
 
 ## Reference

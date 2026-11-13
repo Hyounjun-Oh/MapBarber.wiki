@@ -14,7 +14,7 @@
 - [Labelling](Labelling)
 - [Smart Pick](Smart-Pick)
 - [3D Boxes](3D-Boxes)
-- [Auto 3D Box Tracking](Auto-3D-Box-Tracking)
+- [Auto 3D Box Labelling](Auto-3D-Box-Labelling)
 - [Frame Sequences](Frame-Sequences)
 
 **Reference**
@@ -27,5 +27,5 @@
 **한국어**
 - [홈](Home-ko) · [설치](Installation-ko) · [시작하기](Getting-Started-ko)
 - [복셀](Voxel-Editor-ko) · [포인트 클라우드](Point-Cloud-Editor-ko) · [2D 격자](Grid-Editor-ko) · [변환](Conversion-ko)
-- [라벨링](Labelling-ko) · [스마트 선택](Smart-Pick-ko) · [3D 박스](3D-Boxes-ko) · [자동 3D 박스 추적](Auto-3D-Box-Tracking-ko) · [프레임 시퀀스](Frame-Sequences-ko)
+- [라벨링](Labelling-ko) · [스마트 선택](Smart-Pick-ko) · [3D 박스](3D-Boxes-ko) · [자동 3D 박스 라벨링](Auto-3D-Box-Labelling-ko) · [프레임 시퀀스](Frame-Sequences-ko)
 - [단축키](Keyboard-Shortcuts-ko) · [파일 형식](Files-and-Formats-ko) · [명령행](Command-Line-ko) · [FAQ](FAQ-ko)

@@ -12,7 +12,7 @@ A folder of LiDAR scans with poses opens as one sequence (`Ctrl+Shift+O`, or *Op
 *Load pose file…* chooses another pose file; *Show without poses* drops them.
 
 ## The timeline
-![The timeline in the tracking animation](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/tracking.webp)
+![Merging frames with the timeline, sliding the range and stepping scan by scan](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/frames.gif)
 
 | Action | How |
 |---|---|
@@ -28,7 +28,7 @@ Frames on screen are merged by their poses; every label stays with its own frame
 - *Label only frame* restricts labelling to one frame of those on screen.
 - *Suggest labels in other frames* carries labels of static classes to every other frame as suggestions (within *Match distance*).
 - *Select labels that differ between frames* finds points whose label disagrees with a nearby point of another frame.
-- Moving objects are followed with [[Auto 3D Box Tracking|Auto-3D-Box-Tracking]].
+- Moving objects are labelled with [[Auto 3D Box Labelling|Auto-3D-Box-Labelling]].
 
 ## Files
 Labels are saved per frame in `labels/<frame>.label` (SemanticKITTI layout), boxes in `boxes/<frame>.json`, classes in `labels.yaml`.

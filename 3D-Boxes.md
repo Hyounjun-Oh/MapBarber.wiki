@@ -18,7 +18,7 @@ Splitting uses *Gap between objects* and *Smallest object* from the Objects sect
 - The box list shows how many labelled points a box leaves out (*stray*); *Select labelled points outside their box* picks them to look at or clear.
 
 ## The box list
-Columns: frame, class, object, L × W × H, then the tracking score (`?` below the accept score), points left beside the box, strays, and *corrected* for boxes made or edited by hand. Choosing a box focuses the view on it.
+Columns: frame, class, object, L × W × H, then the auto labelling score (`?` below the accept score), points left beside the box, strays, and *corrected* for boxes made or edited by hand. Choosing a box focuses the view on it.
 
 ## Editing
 - Centre x y z, length width height, yaw [°] fields.
