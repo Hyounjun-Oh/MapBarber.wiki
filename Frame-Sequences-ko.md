@@ -1,6 +1,6 @@
 # 프레임 시퀀스
 
-pose 가 있는 LiDAR 스캔 폴더는 하나의 시퀀스로 열립니다(`Ctrl+Shift+O`, 또는 시작 화면의 *프레임 폴더 열기…*).
+pose 가 있는 LiDAR 스캔 폴더는 하나의 시퀀스로 열립니다(`Ctrl+Shift+O`, 또는 시작 화면의 *프레임 폴더·데이터셋 열기…*). 라벨과 박스를 가진 벤치마크 데이터셋(KITTI object / tracking / raw, nuScenes, Argoverse 2)은 [벤치마크 데이터셋](Benchmark-Datasets-ko)을 보세요.
 
 ## 지원하는 폴더
 | 구성 | 인식 기준 |

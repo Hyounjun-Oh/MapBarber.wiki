@@ -5,7 +5,7 @@ On macOS `Ctrl` is `⌘`. `F1` shows the controls of the current editor.
 ## Files and tabs
 | Keys | Action |
 |---|---|
-| `Ctrl+O` / `Ctrl+Shift+O` | open / open frames folder |
+| `Ctrl+O` / `Ctrl+Shift+O` | open / open frames folder or dataset |
 | `Ctrl+S` / `Ctrl+Shift+S` | save / save as or export |
 | `Ctrl+N` / `Ctrl+Shift+N` | new voxel map / new 2D grid |
 | `Ctrl+W` · `Ctrl+Tab` · `Ctrl+Shift+Tab` | close tab · next · previous |
@@ -37,7 +37,8 @@ On macOS `Ctrl` is `⌘`. `F1` shows the controls of the current editor.
 | `Shift`+drag · `Shift`+right drag · right click | rectangle select · rectangle deselect · deselect |
 | `Ctrl`+drag · `Ctrl`+right drag | paint with the brush · take back, with the view fixed |
 | `Delete` · `Backspace` | erase selection (labeling: clear labels) · undo last selection step |
-| `Ctrl+A` · `Ctrl+Shift+I` · `Esc` or `Ctrl+D` | select all visible · invert · deselect |
+| `Ctrl+A` · `Ctrl+Shift+I` · `Ctrl+D` | select all visible · invert · deselect |
+| `Esc` | from any other tool back to Navigate (the selection stays); in Navigate, deselect |
 | `Shift` · `Alt` while drawing (2D) | lock to 0°·45°·90° or square · from the centre |
 | `O` `F` `U` (2D) | paint occupied · free · unknown |
 

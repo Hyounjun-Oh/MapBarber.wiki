@@ -27,7 +27,8 @@
 | [스마트 선택](Smart-Pick-ko) | 클릭 한 번에 물체·면·평면 선택, 지면 필터 |
 | [3D 박스](3D-Boxes-ko) | 라벨에서 자동으로 만드는 세워진 박스, 편집, 벗어난 점 |
 | [자동 3D 박스 라벨링](Auto-3D-Box-Labeling-ko) | 시퀀스에서 박스와 포인트 라벨을 시간순·역순으로 이어 붙이기 |
-| [벤치마크 내보내기](Benchmark-Export-ko) | SemanticKITTI, KITTI object·tracking, OpenPCDet: 폴더 구성, 캘리브레이션, 제외되는 것 |
+| [벤치마크 데이터셋](Benchmark-Datasets-ko) | KITTI, SemanticKITTI, nuScenes, Argoverse 2 를 라벨·박스와 함께 열기, 수정 내용이 저장되는 곳 |
+| [벤치마크 내보내기](Benchmark-Export-ko) | SemanticKITTI, KITTI object·tracking·tracklets, nuScenes, OpenPCDet: 폴더 구성, 클래스 이름, 제외되는 것 |
 | [프레임 시퀀스](Frame-Sequences-ko) | 스캔 폴더, pose, 타임라인, 프레임 간 라벨 전달 |
 
 ## 참고

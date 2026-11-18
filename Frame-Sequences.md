@@ -1,6 +1,6 @@
 # Frame Sequences
 
-A folder of LiDAR scans with poses opens as one sequence (`Ctrl+Shift+O`, or *Open frames folder…* on the start screen).
+A folder of LiDAR scans with poses opens as one sequence (`Ctrl+Shift+O`, or *Open frames folder or dataset…* on the start screen). Benchmark datasets with their own labels and boxes (KITTI object / tracking / raw, nuScenes, Argoverse 2) are described in [Benchmark Datasets](Benchmark-Datasets).
 
 ## Supported folders
 | Layout | Recognised by |

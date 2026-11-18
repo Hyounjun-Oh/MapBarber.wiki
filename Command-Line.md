@@ -11,6 +11,7 @@ Without `--output` or `--info` the editor opens. With them, nothing is shown and
 ./mapbarber.sh scan.pcd --remove-outliers 16 2.0 -o scan_clean.pcd
 ./mapbarber.sh scan.pcd -r 0.05 -o scan.bt                     # cloud -> octree
 ./mapbarber.sh path/to/drive --info                            # a frames folder: frames, poses, labels
+./mapbarber.sh /data/nuscenes::v1.0-mini/scene-0061 --info     # one sequence of a dataset (folder::sequence)
 ```
 
 When the output format cannot hold something, the losses are printed on stderr.

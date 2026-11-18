@@ -3,9 +3,9 @@
 ![Opening three kinds of map in tabs, converting and switching language](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/overview.gif)
 
 ## Opening maps
-- **Start screen:** one card per map type — *Voxel map*, *Point cloud* (also *Open frames folder…*), *2D occupancy grid*.
+- **Start screen:** one card per map type — *Voxel map*, *Point cloud* (also *Open frames folder or dataset…*), *2D occupancy grid*.
 - **Open** (`Ctrl+O`) or drop files on the window; several at once is fine. Each file opens in its own tab with the matching editor; a file that is already open is brought to the front.
-- **Frames folder** (`Ctrl+Shift+O`): a folder of LiDAR scans with poses opens as one sequence in the point cloud editor, in labeling mode — see [Frame Sequences](Frame-Sequences).
+- **Frames folder or dataset** (`Ctrl+Shift+O`): a folder of LiDAR scans with poses opens as one sequence in the point cloud editor, in labeling mode — see [Frame Sequences](Frame-Sequences); a KITTI, nuScenes or Argoverse 2 folder opens with its own labels and boxes — see [Benchmark Datasets](Benchmark-Datasets).
 - Detection looks at the extension first and the file signature second, so `map.bt.bak_20240101` still opens as an octree. Damaged or unrelated files are refused with a short reason.
 
 ## Working with tabs

@@ -11,6 +11,7 @@
 ./mapbarber.sh scan.pcd --remove-outliers 16 2.0 -o scan_clean.pcd
 ./mapbarber.sh scan.pcd -r 0.05 -o scan.bt                     # 클라우드 -> 옥트리
 ./mapbarber.sh path/to/drive --info                            # 프레임 폴더: 프레임, pose, 라벨
+./mapbarber.sh /data/nuscenes::v1.0-mini/scene-0061 --info     # 데이터셋의 시퀀스 하나 (폴더::시퀀스)
 ```
 
 출력 형식이 담지 못하는 정보가 있으면 stderr 에 출력합니다.
