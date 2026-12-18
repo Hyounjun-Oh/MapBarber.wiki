@@ -1,1 +1,1 @@
-MapBarber 2.0.1 · MIT © 2026 Hyounjun Oh · [Repository](https://github.com/Hyounjun-Oh/MapBarber) · Cite: H. Oh, *MapBarber*, v2.0.1, 2026 · Feature animations recorded with version 1 · LiDAR scenes: KITTI raw dataset (CC BY-NC-SA 3.0)
+MapBarber 2.0.0 · MIT © 2026 Hyounjun Oh · [Repository](https://github.com/Hyounjun-Oh/MapBarber) · Cite: H. Oh, *MapBarber*, v2.0.0, 2026 · Feature animations recorded with version 1 · LiDAR scenes: KITTI raw dataset (CC BY-NC-SA 3.0)
