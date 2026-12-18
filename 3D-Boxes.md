@@ -1,6 +1,6 @@
 # 3D Boxes
 
-![Auto 3D boxes for cars and pedestrians on a KITTI frame, then editing one](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/boxes.gif)
+![Auto 3D boxes for cars and pedestrians on a KITTI frame, then editing one](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/boxes.gif)
 
 <sub>LiDAR data: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), drive 2011_09_26_0005 (Geiger et al.), CC BY-NC-SA 3.0; frame 0 labeled by hand.</sub>
 

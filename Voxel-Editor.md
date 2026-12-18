@@ -1,6 +1,6 @@
 # Voxel Editor
 
-![Removing floating specks and a ghost blob, filling a hole and adding voxels](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/voxel.gif)
+![Removing floating specks and a ghost blob, filling a hole and adding voxels](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/voxel.gif)
 
 Opens OctoMap `.bt` (binary), `.ot` (`OcTree`, `OcTreeStamped`, `ColorOcTree`) and `.npz` voxel archives.
 

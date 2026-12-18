@@ -1,6 +1,6 @@
 # Point Cloud Editor
 
-![Selecting outliers, erasing a streak, colouring by intensity and thinning out](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/cloud.gif)
+![Selecting outliers, erasing a streak, colouring by intensity and thinning out](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/cloud.gif)
 
 Opens `.pcd` (ascii, binary, organized), `.ply`, `.xyz` / `.txt` / `.csv`, `.npy`, `.npz`, `.las` / `.laz` and LiDAR `.bin` scans.
 

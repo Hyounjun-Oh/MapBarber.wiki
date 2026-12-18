@@ -12,7 +12,7 @@ pose 가 있는 LiDAR 스캔 폴더는 하나의 시퀀스로 열립니다(`Ctrl
 *pose 파일 불러오기…*로 다른 pose 파일을 고르고, *pose 없이 보기*로 pose 를 뺍니다.
 
 ## 타임라인
-![타임라인으로 프레임을 합치고, 구간을 넘기고, 스캔 하나씩 보는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/frames.gif)
+![타임라인으로 프레임을 합치고, 구간을 넘기고, 스캔 하나씩 보는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/frames.gif)
 
 | 동작 | 방법 |
 |---|---|

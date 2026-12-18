@@ -1,6 +1,6 @@
 # 시작하기
 
-![세 종류의 맵을 탭으로 열고, 변환하고, 언어를 바꾸는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/overview.gif)
+![세 종류의 맵을 탭으로 열고, 변환하고, 언어를 바꾸는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/overview.gif)
 
 ## 맵 열기
 - **시작 화면:** 맵 종류별 카드 — *복셀 맵*, *포인트 클라우드*(*프레임 폴더 열기…* 포함), *2D 점유 격자*.
@@ -27,7 +27,7 @@
 - 형식이 담지 못하는 정보(색, 빈 공간, 필드)가 있으면 쓰기 전에 무엇이 빠지는지 정확히 알려 줍니다.
 
 ## 데모로 써 보기
-[`demo/`](https://github.com/Hyounjun-Oh/MapBarber/tree/main/demo) 에는 센서를 시뮬레이션해 만든, 결함과 실제 치수를 아는 맵과 단계별 점검표가 있습니다.
+[`demo/`](https://github.com/Hyounjun-Oh/MapBarber/tree/python-legacy/demo) (`python-legacy` 브랜치에 있으며, 버전 2 에서도 똑같이 열립니다)에는 센서를 시뮬레이션해 만든, 결함과 실제 치수를 아는 맵과 단계별 점검표가 있습니다.
 
 ## 언어
 **언어** 메뉴: English, 한국어, 日本語, 简体中文, Deutsch, Español. 선택은 기억됩니다.

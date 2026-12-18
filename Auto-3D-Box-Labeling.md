@@ -1,6 +1,6 @@
 # Auto 3D Box Labeling
 
-![Auto 3D box labeling from the hand-labeled frame 0 through all 154 scans of a KITTI drive](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/auto_labeling.webp)
+![Auto 3D box labeling from the hand-labeled frame 0 through all 154 scans of a KITTI drive](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/auto_labeling.webp)
 
 <sub>LiDAR data: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), drive 2011_09_26_0005 (Geiger et al.), CC BY-NC-SA 3.0; frame 0 labeled by hand. Labeled automatically from frame 0 to 153 in one run, then played back scan by scan with the view fixed to the LiDAR.</sub>
 

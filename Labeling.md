@@ -1,6 +1,6 @@
 # Labeling
 
-![Browsing a frame labeled by hand: class list, one class only, select a class, colour by object, protection](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/labeling.gif)
+![Browsing a frame labeled by hand: class list, one class only, select a class, colour by object, protection](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/labeling.gif)
 
 <sub>LiDAR data: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), drive 2011_09_26_0005 (Geiger et al.), CC BY-NC-SA 3.0; frame 0 labeled by hand.</sub>
 

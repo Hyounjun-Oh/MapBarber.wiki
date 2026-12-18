@@ -1,6 +1,6 @@
 # 복셀 편집기
 
-![떠 있는 잡음과 잔상 덩어리를 지우고, 구멍을 메우고, 복셀을 추가하는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/voxel.gif)
+![떠 있는 잡음과 잔상 덩어리를 지우고, 구멍을 메우고, 복셀을 추가하는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/voxel.gif)
 
 OctoMap `.bt`(바이너리), `.ot`(`OcTree`, `OcTreeStamped`, `ColorOcTree`), 복셀 `.npz` 를 엽니다.
 

@@ -1,6 +1,6 @@
 # 라벨링
 
-![직접 라벨링한 프레임 둘러보기: 클래스 목록, 한 클래스만 보기, 클래스 전체 선택, 물체별 색, 보호](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/labeling.gif)
+![직접 라벨링한 프레임 둘러보기: 클래스 목록, 한 클래스만 보기, 클래스 전체 선택, 물체별 색, 보호](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/labeling.gif)
 
 <sub>LiDAR 데이터: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), 2011_09_26_0005 주행 (Geiger et al.), CC BY-NC-SA 3.0. 0번 프레임은 직접 라벨링한 GT.</sub>
 

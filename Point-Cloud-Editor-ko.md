@@ -1,6 +1,6 @@
 # 포인트 클라우드 편집기
 
-![이상점을 선택하고, 줄무늬를 지우고, intensity 로 색칠하고, 솎아내는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/cloud.gif)
+![이상점을 선택하고, 줄무늬를 지우고, intensity 로 색칠하고, 솎아내는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/cloud.gif)
 
 `.pcd`(ascii, binary, 정렬형), `.ply`, `.xyz` / `.txt` / `.csv`, `.npy`, `.npz`, `.las` / `.laz`, LiDAR `.bin` 스캔을 엽니다.
 

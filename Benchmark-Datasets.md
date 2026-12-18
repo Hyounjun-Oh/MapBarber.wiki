@@ -9,7 +9,7 @@ Open a benchmark dataset with *Open frames folder or dataset…* (`Ctrl+Shift+O`
 | KITTI raw | a drive `…_sync/` with `tracklet_labels.xml` | tracklet boxes, poses from `oxts`, calibration one folder up |
 | SemanticKITTI, KITTI odometry | `sequences/NN/` | point labels (class and object), poses |
 | nuScenes (v1.0-mini, trainval) | the dataroot holding `v1.0-*/` and `samples/` | `LIDAR_TOP` keyframes of one scene, boxes, lidarseg, panoptic, ego poses |
-| Argoverse 2 Sensor | one log folder, or a split folder holding logs | sweeps, cuboids, city poses — needs `pip install pyarrow` |
+| Argoverse 2 Sensor | one log folder, or a split folder holding logs | sweeps, cuboids, city poses (read by MapBarber's own feather reader) |
 
 A plain folder of scans still opens as before — see [Frame Sequences](Frame-Sequences).
 
@@ -58,10 +58,10 @@ Boxes read from a dataset count as made by hand (auto labeling starts from them 
 - **nuScenes:** folders MapBarber reads and folders it writes were loaded with the official nuscenes-devkit; box positions in the LiDAR frame agree within 10⁻¹³ m, lidarseg names and instances match.
 - **Argoverse 2:** on an official sweep, the points inside each of 81 cuboids equal the dataset's `num_interior_pts` exactly (9,399 points).
 
-These checks used hand-made folders and official sample files, not full downloads of each dataset.
+These checks used hand-made folders and official sample files, not full downloads of each dataset. They were made with version 1; version 2 is tested to write the same files.
 
 ## Limits
 - nuScenes: `LIDAR_TOP` keyframes only (no sweeps, cameras or radar). The trainval tables are large: opening takes a while and a few GB of memory.
 - KITTI object frames are unrelated scenes without poses: look at one frame at a time.
-- Argoverse 2 needs the optional `pyarrow` package and is read only.
+- Argoverse 2 is read only: there is no export in its format.
 - Not supported: Waymo Open Dataset (needs TensorFlow / protobuf), PandaSet (pickled pandas tables).

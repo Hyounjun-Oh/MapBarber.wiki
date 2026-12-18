@@ -12,7 +12,7 @@ A folder of LiDAR scans with poses opens as one sequence (`Ctrl+Shift+O`, or *Op
 *Load pose file…* chooses another pose file; *Show without poses* drops them.
 
 ## The timeline
-![Merging frames with the timeline, sliding the range and stepping scan by scan](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/frames.gif)
+![Merging frames with the timeline, sliding the range and stepping scan by scan](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/frames.gif)
 
 | Action | How |
 |---|---|

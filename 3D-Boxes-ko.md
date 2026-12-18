@@ -1,6 +1,6 @@
 # 3D 박스
 
-![KITTI 프레임에서 차와 보행자에 자동 3D 박스를 만들고 하나를 편집](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/boxes.gif)
+![KITTI 프레임에서 차와 보행자에 자동 3D 박스를 만들고 하나를 편집](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/boxes.gif)
 
 <sub>LiDAR 데이터: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), 2011_09_26_0005 주행 (Geiger et al.), CC BY-NC-SA 3.0. 0번 프레임은 직접 라벨링한 GT.</sub>
 

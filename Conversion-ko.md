@@ -1,6 +1,6 @@
 # 변환
 
-![포인트 클라우드를 복셀 맵과 2D 격자로 바꾸고 원래 포인트로 되돌리는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/conversion.gif)
+![포인트 클라우드를 복셀 맵과 2D 격자로 바꾸고 원래 포인트로 되돌리는 장면](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/conversion.gif)
 
 **변환** 메뉴는 지금 맵을 다른 종류로 바꿔 새 탭에 엽니다. 원본은 그대로입니다.
 

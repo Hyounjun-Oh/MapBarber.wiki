@@ -9,7 +9,7 @@
 | KITTI raw | `tracklet_labels.xml` 이 있는 주행 폴더 `…_sync/` | tracklet 박스, `oxts` 의 pose, 한 단계 위 폴더의 캘리브레이션 |
 | SemanticKITTI, KITTI odometry | `sequences/NN/` | 포인트 라벨(클래스와 물체), pose |
 | nuScenes (v1.0-mini, trainval) | `v1.0-*/` 와 `samples/` 가 있는 dataroot | 한 장면의 `LIDAR_TOP` 키프레임, 박스, lidarseg, panoptic, ego pose |
-| Argoverse 2 Sensor | 로그 폴더 하나, 또는 로그들이 든 split 폴더 | 스윕, cuboid, city pose — `pip install pyarrow` 필요 |
+| Argoverse 2 Sensor | 로그 폴더 하나, 또는 로그들이 든 split 폴더 | 스윕, cuboid, city pose (MapBarber 자체 feather 리더로 읽음) |
 
 일반 스캔 폴더는 예전과 같이 열립니다 — [프레임 시퀀스](Frame-Sequences-ko) 참고.
 
@@ -58,10 +58,10 @@
 - **nuScenes:** MapBarber 가 읽는 폴더와 쓰는 폴더를 공식 nuscenes-devkit 으로 열었습니다. LiDAR 좌표계의 박스 위치는 10⁻¹³ m 이내로 같고, lidarseg 이름과 instance 도 맞습니다.
 - **Argoverse 2:** 공식 스윕에서 cuboid 81개 안의 포인트 수가 데이터셋의 `num_interior_pts` 와 정확히 같습니다(9,399점).
 
-이 검증은 직접 만든 폴더와 공식 예제 파일로 했고, 각 데이터셋 전체를 받아서 한 것은 아닙니다.
+이 검증은 직접 만든 폴더와 공식 예제 파일로 했고, 각 데이터셋 전체를 받아서 한 것은 아닙니다. 검증은 버전 1 로 했고, 버전 2 는 같은 파일을 쓰는지 테스트로 확인합니다.
 
 ## 제한
 - nuScenes: `LIDAR_TOP` 키프레임만 읽습니다(스윕, 카메라, 레이더 제외). trainval 테이블이 커서 열 때 시간이 걸리고 메모리를 몇 GB 씁니다.
 - KITTI object 프레임은 서로 다른 장면이고 pose 가 없습니다. 한 프레임씩 보세요.
-- Argoverse 2 는 선택 패키지 `pyarrow` 가 필요하고 읽기만 됩니다.
+- Argoverse 2 는 읽기만 됩니다: 그 형식으로 내보내지는 않습니다.
 - 지원하지 않음: Waymo Open Dataset(TensorFlow / protobuf 필요), PandaSet(pickle 된 pandas 테이블).

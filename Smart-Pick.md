@@ -1,6 +1,6 @@
 # Smart Pick
 
-![Smart pick on a KITTI frame: a car, a pedestrian, a pole and the road, each with one click](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/smart_pick.gif)
+![Smart pick on a KITTI frame: a car, a pedestrian, a pole and the road, each with one click](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/smart_pick.gif)
 
 <sub>LiDAR data: [KITTI raw dataset](https://www.cvlibs.net/datasets/kitti/raw_data.php), drive 2011_09_26_0005 (Geiger et al.), CC BY-NC-SA 3.0; frame 0 labeled by hand.</sub>
 

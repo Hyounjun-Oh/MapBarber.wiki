@@ -1,6 +1,6 @@
 # Getting Started
 
-![Opening three kinds of map in tabs, converting and switching language](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/overview.gif)
+![Opening three kinds of map in tabs, converting and switching language](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/overview.gif)
 
 ## Opening maps
 - **Start screen:** one card per map type — *Voxel map*, *Point cloud* (also *Open frames folder or dataset…*), *2D occupancy grid*.
@@ -27,7 +27,7 @@
 - When a format cannot hold something (colours, free space, fields), a dialog lists exactly what would be left out before anything is written.
 
 ## Try it
-[`demo/`](https://github.com/Hyounjun-Oh/MapBarber/tree/main/demo) holds maps made from simulated sensors with known defects and true dimensions, and a step-by-step checklist.
+[`demo/`](https://github.com/Hyounjun-Oh/MapBarber/tree/python-legacy/demo) (in the branch `python-legacy`; the files open the same in version 2) holds maps made from simulated sensors with known defects and true dimensions, and a step-by-step checklist.
 
 ## Language
 **Language** menu: English, 한국어, 日本語, 简体中文, Deutsch, Español. The choice is remembered.

@@ -1,6 +1,6 @@
 # 2D Grid Editor
 
-![Clearing speckles, closing a doorway, drawing obstacles, filling a hole and trimming the border](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/main/docs/media/grid.gif)
+![Clearing speckles, closing a doorway, drawing obstacles, filling a hole and trimming the border](https://raw.githubusercontent.com/Hyounjun-Oh/MapBarber/python-legacy/docs/media/grid.gif)
 
 Opens ROS map_server maps: a `.yaml` with `.pgm` / `.png` / `.bmp`, or the bare image.
 

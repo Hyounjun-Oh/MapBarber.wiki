@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-On macOS `Ctrl` is `⌘`. `F1` shows the controls of the current editor.
+`F1` shows the controls of the current editor.
 
 ## Files and tabs
 | Keys | Action |
@@ -10,6 +10,8 @@ On macOS `Ctrl` is `⌘`. `F1` shows the controls of the current editor.
 | `Ctrl+N` / `Ctrl+Shift+N` | new voxel map / new 2D grid |
 | `Ctrl+W` · `Ctrl+Tab` · `Ctrl+Shift+Tab` | close tab · next · previous |
 | `Ctrl+Z` / `Ctrl+Shift+Z` or `Ctrl+Y` | undo / redo |
+| `Ctrl+Alt+S` / `Ctrl+E` | labeling: save labels only / export in standard formats |
+| `Ctrl+Q` | quit |
 | `F11` | full screen |
 
 ## View
