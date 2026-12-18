@@ -91,6 +91,8 @@ or in `~/.gemini/settings.json`:
 
 ChatGPT on the web and other clients that reach MCP servers only over the internet cannot be used: MapBarber opens no network port, by design. Labeling by sight needs a client that passes the images of tools to the model (Claude and Gemini CLI do); without pictures the model still has counts, extents and lists. After rebuilding MapBarber, restart the window and the client so that both run the new program.
 
+To watch the work, register the window server (`--window`). A client given only the windowless server and asked to work "in the viewer" may try to operate the window with simulated mouse and keyboard input (this has happened with Codex): tell it to use the MapBarber tools only — the server and the labeling skill tell it too.
+
 ## Step by step
 
 1. **Build once:** `./mapbarber.sh` (it installs what is missing and builds `build/app/mapbarber-mcp` with the window).
@@ -122,6 +124,21 @@ The tools the model gets: `open`, `info`, `classes`, `rules`, `picture`, `photos
 ## Measuring speed and accuracy
 
 `--mcp-eval-dir DIR` for the window, `--eval-dir DIR` for the server on its own. Every call adds a line to `DIR/mcp_calls.jsonl` (time, tool, success, duration, arguments), and the tool `snapshot` writes the labels, boxes and classes into `DIR/<name>/` without asking — for scoring a session against ground truth afterwards.
+
+## Labeling skill
+
+[`skills/mapbarber-labeling`](https://github.com/Hyounjun-Oh/MapBarber/blob/main/skills/mapbarber-labeling/SKILL.md) teaches the model how to label well: read all 360° of the cloud, write a scene note, split it into clusters and segments, decide each cluster by size, shape, place, context and photo (an evidence vote when unsure), divide the ground into bands, box every object with sensible sizes and headings, and check every frame. It is an [Agent Skill](https://agentskills.io) — one `SKILL.md` that Claude, ChatGPT (Codex) and Gemini read alike:
+
+```bash
+# Claude Code
+mkdir -p ~/.claude/skills && cp -r skills/mapbarber-labeling ~/.claude/skills/
+# ChatGPT (Codex CLI) and Gemini CLI both read ~/.agents/skills
+mkdir -p ~/.agents/skills && cp -r skills/mapbarber-labeling ~/.agents/skills/
+# or, in Gemini CLI only
+gemini skills install https://github.com/Hyounjun-Oh/MapBarber.git --path skills/mapbarber-labeling
+```
+
+Restart the client. The skill comes in by itself when you ask to label with MapBarber; to call it by name, use `/mapbarber-labeling` in Claude Code or `$mapbarber-labeling` in Codex (`/skills` lists the skills in Codex and Gemini CLI). Copying it into a project instead (`.claude/skills/`, `.agents/skills/`) keeps it to that project.
 
 ## When something does not work
 

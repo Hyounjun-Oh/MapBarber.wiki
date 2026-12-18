@@ -25,7 +25,7 @@ English, 한국어, 日本語, 简体中文, Deutsch, Español. 추가하려면 
 ## 라이선스와 인용
 MapBarber 는 MIT 라이선스이며 © 2026 Hyounjun Oh 입니다. 복사본에는 저작권 표시를 남기고, MapBarber 를 쓴 결과물에는 다음과 같이 인용해야 합니다.
 
-> H. Oh, *MapBarber*, v2.0.0, 2026. https://github.com/Hyounjun-Oh/MapBarber
+> H. Oh, *MapBarber*, v2.0.1, 2026. https://github.com/Hyounjun-Oh/MapBarber
 
 BibTeX 와 서드파티 라이선스: [README › License and citation](https://github.com/Hyounjun-Oh/MapBarber#license-and-citation), [THIRD_PARTY_NOTICES.md](https://github.com/Hyounjun-Oh/MapBarber/blob/main/THIRD_PARTY_NOTICES.md).
 

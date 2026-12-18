@@ -25,7 +25,7 @@ English, 한국어, 日本語, 简体中文, Deutsch, Español. To add one, copy
 ## License and citation
 MapBarber is MIT-licensed, © 2026 Hyounjun Oh. Keep the copyright notice in copies, and cite MapBarber in work that uses it:
 
-> H. Oh, *MapBarber*, v2.0.0, 2026. https://github.com/Hyounjun-Oh/MapBarber
+> H. Oh, *MapBarber*, v2.0.1, 2026. https://github.com/Hyounjun-Oh/MapBarber
 
 BibTeX and the third-party licenses: [README › License and citation](https://github.com/Hyounjun-Oh/MapBarber#license-and-citation), [THIRD_PARTY_NOTICES.md](https://github.com/Hyounjun-Oh/MapBarber/blob/main/THIRD_PARTY_NOTICES.md).
 
